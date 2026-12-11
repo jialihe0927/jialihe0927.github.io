@@ -22,19 +22,3 @@
         toggle.focus();
       }
     });
-
-    const navLinks = document.querySelectorAll('nav a');
-    function updateNavigation() {
-      const current = location.hash || '#home';
-      navLinks.forEach(link => {
-        if (link.getAttribute('href') === current) {
-          link.setAttribute('aria-current', 'location');
-        } else {
-          link.removeAttribute('aria-current');
-        }
-      });
-    }
-
-    window.addEventListener('hashchange', updateNavigation);
-    updateNavigation();
-  
